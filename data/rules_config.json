@@ -1,0 +1,34 @@
+{
+  "verified": false,
+  "note": "Every value below must be checked against the official Insurance Ombudsman Rules 2017 (as amended) and current IRDAI circulars before launch.",
+  "insurer_reply_wait_days": {
+    "value": 30,
+    "status": "TODO: confirm"
+  },
+  "ombudsman_filing_limit_days": {
+    "value": 365,
+    "status": "TODO: confirm"
+  },
+  "ombudsman_money_limit_inr": {
+    "value": 5000000,
+    "status": "TODO: confirm (reported as ₹50 lakh)"
+  },
+  "sources": {
+    "ombudsman_rules": {
+      "name": "Insurance Ombudsman Rules, 2017 (as amended)",
+      "url": "TODO: official link"
+    },
+    "cio_site": {
+      "name": "Council for Insurance Ombudsmen",
+      "url": "https://www.cioins.co.in/"
+    },
+    "irdai_health_circular": {
+      "name": "IRDAI Master Circular on Health Insurance",
+      "url": "TODO: official link"
+    }
+  },
+  "max_standard_waiting_period_days": {
+    "value": 1460,
+    "status": "TODO: confirm (longest common specific-disease / PED waiting period, reported as up to 4 years; may have changed)"
+  }
+}
