@@ -1,0 +1,154 @@
+[
+  {
+    "id": "ped_nondisclosure",
+    "label": "Pre-existing disease not disclosed",
+    "explain": "The insurer says you had a condition before buying the policy and didn't declare it.",
+    "helps": [
+      "Proof the condition was diagnosed after the policy started",
+      "Proposal form copy",
+      "Doctor's certificate on onset date"
+    ],
+    "keywords": [
+      "pre-existing",
+      "PED",
+      "non-disclosure",
+      "suppression",
+      "material fact",
+      "not disclosed",
+      "undisclosed",
+      "pre existing"
+    ]
+  },
+  {
+    "id": "waiting_period",
+    "label": "Waiting period not completed",
+    "explain": "The insurer says the treatment falls within a waiting period in your policy.",
+    "helps": [
+      "Policy start date and renewal history",
+      "Portability / continuity proof"
+    ],
+    "keywords": [
+      "waiting period",
+      "30 days",
+      "two years",
+      "specific disease waiting"
+    ]
+  },
+  {
+    "id": "not_medically_necessary",
+    "label": "Hospitalisation not medically necessary",
+    "explain": "The insurer says you could have been treated without admission.",
+    "helps": [
+      "Treating doctor's letter explaining why admission was needed",
+      "Case sheet, vitals, test results"
+    ],
+    "keywords": [
+      "not medically necessary",
+      "OPD",
+      "investigation only",
+      "evaluation purpose",
+      "hospitalisation not required",
+      "hospitalization not required",
+      "admission not required"
+    ]
+  },
+  {
+    "id": "daycare_opd",
+    "label": "Day-care / OPD treatment excluded",
+    "explain": "The insurer says the treatment didn't need 24-hour admission and isn't on the day-care list.",
+    "helps": [
+      "Policy day-care procedure list",
+      "Discharge summary"
+    ],
+    "keywords": [
+      "day care",
+      "less than 24 hours",
+      "outpatient"
+    ]
+  },
+  {
+    "id": "room_rent",
+    "label": "Room-rent limit / proportionate deduction",
+    "explain": "The insurer reduced the claim because the room cost more than the policy limit.",
+    "helps": [
+      "Policy room-rent clause",
+      "Itemised bill"
+    ],
+    "keywords": [
+      "room rent",
+      "proportionate",
+      "capping",
+      "eligible room"
+    ]
+  },
+  {
+    "id": "documents_late",
+    "label": "Documents incomplete / late intimation",
+    "explain": "The insurer says papers were missing or you informed them late.",
+    "helps": [
+      "Proof of submission dates",
+      "Emails / courier receipts",
+      "Reason for delay"
+    ],
+    "keywords": [
+      "documents not submitted",
+      "late intimation",
+      "delay",
+      "deficiency",
+      "intimation",
+      "incomplete documents"
+    ]
+  },
+  {
+    "id": "exclusion",
+    "label": "Specific exclusion clause",
+    "explain": "The insurer says this treatment is excluded by a clause in the policy.",
+    "helps": [
+      "Exact clause wording",
+      "Doctor's note on the actual treatment"
+    ],
+    "keywords": [
+      "excluded",
+      "exclusion",
+      "not covered"
+    ]
+  },
+  {
+    "id": "policy_lapsed",
+    "label": "Policy not in force",
+    "explain": "The insurer says the policy had lapsed or wasn't active.",
+    "helps": [
+      "Premium payment receipts",
+      "Renewal notices"
+    ],
+    "keywords": [
+      "lapsed",
+      "not in force",
+      "grace period"
+    ]
+  },
+  {
+    "id": "fraud_alleged",
+    "label": "Fraud / misrepresentation alleged",
+    "explain": "The insurer alleges the claim or proposal was false.",
+    "helps": [
+      "All original records",
+      "Consider a lawyer"
+    ],
+    "keywords": [
+      "fraud",
+      "misrepresentation",
+      "fabricated",
+      "investigation"
+    ]
+  },
+  {
+    "id": "other",
+    "label": "Other / unclear reason",
+    "explain": "The reason given doesn't clearly fit a category, or is vague.",
+    "helps": [
+      "Ask the insurer in writing for the exact clause relied on"
+    ],
+    "keywords": []
+  }
+]
