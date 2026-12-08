@@ -1,0 +1,24 @@
+SAMPLE ONLY: fictional insurer and details, for demo purposes.
+
+Sample Health Insurance Co. Ltd.
+Claims Department
+
+Date: 12/09/2026
+
+Policy No: SHI/2024/000123
+Claim No: CL-2026-778899
+Patient: Ravi Kumar
+Claim amount: ₹1,42,500
+
+Subject: Repudiation of claim
+
+Dear Sir/Madam,
+
+We have reviewed your claim for hospitalisation from 02/09/2026 to 05/09/2026 at City Care Hospital.
+
+We regret to inform you that the claim is not admissible as the ailment, Type 2 Diabetes with complications, is a pre-existing disease which was not disclosed at the time of proposal. The claim is therefore repudiated under the policy terms and conditions.
+
+If you are not satisfied, you may write to our Grievance Redressal Officer.
+
+Yours faithfully,
+Claims Manager
