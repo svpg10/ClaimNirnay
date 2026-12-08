@@ -1,0 +1,16 @@
+{
+  "sample": true,
+  "note": "SAMPLE DATA: fictional records for development only. Replace with real Ombudsman awards (see scripts/build_awards.py) before launch.",
+  "total": 20,
+  "byInsurer": {
+    "Sample Health Insurance Co. Ltd.": 1,
+    "Sample Insurer A": 7,
+    "Sample Insurer B": 6,
+    "Sample Insurer C": 6
+  },
+  "byYear": {
+    "2022": 4,
+    "2023": 7,
+    "2024": 9
+  }
+}
