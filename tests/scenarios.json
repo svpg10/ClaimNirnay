@@ -1,0 +1,413 @@
+[
+  {
+    "name": "all good, rejected again",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": "rejected_again",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A1": "pass",
+      "A2": "pass",
+      "A3": "pass",
+      "A4": "pass"
+    }
+  },
+  {
+    "name": "not written",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "no",
+      "grievanceDate": null,
+      "insurerReply": null,
+      "caseInCourt": null
+    },
+    "expect": {
+      "A1": "fail",
+      "A2": "fail",
+      "A3": "pass"
+    }
+  },
+  {
+    "name": "not sure if written",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "not_sure",
+      "grievanceDate": null,
+      "insurerReply": null,
+      "caseInCourt": null
+    },
+    "expect": {
+      "A1": "unknown",
+      "A2": "unknown"
+    }
+  },
+  {
+    "name": "no reply, waited 59 days",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": "no_reply",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A2": "pass"
+    }
+  },
+  {
+    "name": "no reply, only 8 days",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-11-30",
+      "insurerReply": "no_reply",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A2": "fail"
+    }
+  },
+  {
+    "name": "no reply, exactly 30 days",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-11-08",
+      "insurerReply": "no_reply",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A2": "pass"
+    }
+  },
+  {
+    "name": "no reply, grievance date missing",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": null,
+      "insurerReply": "no_reply",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A2": "unknown",
+      "A3": "unknown"
+    }
+  },
+  {
+    "name": "reply unanswered field",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": null,
+      "caseInCourt": null
+    },
+    "expect": {
+      "A2": "unknown"
+    }
+  },
+  {
+    "name": "partly accepted",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": "partly_accepted",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A2": "pass"
+    }
+  },
+  {
+    "name": "grievance over a year ago",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2025-11-01",
+      "insurerReply": "rejected_again",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A3": "fail"
+    }
+  },
+  {
+    "name": "not written, rejection over a year ago",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2025-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "no",
+      "grievanceDate": null,
+      "insurerReply": null,
+      "caseInCourt": null
+    },
+    "expect": {
+      "A3": "fail"
+    }
+  },
+  {
+    "name": "not written, rejection date missing",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": null,
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "no",
+      "grievanceDate": null,
+      "insurerReply": null,
+      "caseInCourt": null
+    },
+    "expect": {
+      "A3": "unknown"
+    }
+  },
+  {
+    "name": "amount missing",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": null,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": "rejected_again",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A4": "unknown"
+    }
+  },
+  {
+    "name": "amount at cap",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 5000000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": "rejected_again",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A4": "pass"
+    }
+  },
+  {
+    "name": "amount above cap",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 5000001,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": "rejected_again",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A4": "fail"
+    }
+  },
+  {
+    "name": "case in court",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": "rejected_again",
+      "caseInCourt": "yes"
+    },
+    "expect": {
+      "A5": "fail"
+    }
+  },
+  {
+    "name": "no case in court",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": "rejected_again",
+      "caseInCourt": "no"
+    },
+    "expect": {
+      "A5": "pass"
+    }
+  },
+  {
+    "name": "court not answered",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 100000,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": "rejected_again",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A5": "unknown",
+      "A6": "unknown"
+    }
+  },
+  {
+    "name": "everything blank",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": null,
+      "policyNumber": null,
+      "claimAmount": null,
+      "rejectionDate": null,
+      "rejectionReasonText": null,
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "not_sure",
+      "grievanceDate": null,
+      "insurerReply": null,
+      "caseInCourt": null
+    },
+    "expect": {
+      "A1": "unknown",
+      "A2": "unknown",
+      "A3": "unknown",
+      "A4": "unknown"
+    }
+  },
+  {
+    "name": "zero amount",
+    "today": "2026-12-08",
+    "claim": {
+      "insurer": "Sample Insurer A",
+      "policyNumber": null,
+      "claimAmount": 0,
+      "rejectionDate": "2026-10-01",
+      "rejectionReasonText": "pre-existing disease not disclosed",
+      "clauseCited": null,
+      "policyStartDate": null,
+      "wroteToInsurer": "yes",
+      "grievanceDate": "2026-10-10",
+      "insurerReply": "rejected_again",
+      "caseInCourt": null
+    },
+    "expect": {
+      "A4": "pass"
+    }
+  }
+]
