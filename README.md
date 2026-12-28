@@ -1,25 +1,22 @@
+<div align="center">
+
 # ClaimNirnay
 
 **Claim rejected? Find out if it's fair.**
 
+<p><a href="https://claimnirnay.vercel.app"><img src="https://img.shields.io/badge/Live_demo-2563eb?style=for-the-badge" alt="Live demo"></a></p>
+
+<p><img src="https://img.shields.io/badge/Next.js-1f2937?style=flat-square" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-1f2937?style=flat-square" alt="TypeScript"> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="License"></a></p>
+
+<p><a href="#why-it-exists">Why it exists</a> · <a href="#what-you-can-do">What you can do</a> · <a href="#quick-start">Quick start</a> · <a href="#status-and-limits">Status and limits</a></p>
+
+</div>
+
+<p align="center"><img src="docs/screenshot.png" alt="ClaimNirnay home page" width="100%"></p>
+
 A free, open-source checker for rejected health-insurance claims in India. Upload the rejection letter and in under a minute it shows whether the rejection looks challengeable, whether you can take it to the Insurance Ombudsman right now, what happened in similar past rulings, and ready-to-send letters. It all runs in your browser, and nothing is uploaded.
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
 > **Not affiliated with any insurer, IRDAI or the Insurance Ombudsman.** ClaimNirnay gives information, not legal advice, and never predicts the outcome. Check the official rules at [cioins.co.in](https://www.cioins.co.in) before you file.
-
-![ClaimNirnay home page](docs/screenshot.png)
-
-## Contents
-
-- [Why it exists](#why-it-exists)
-- [What you can do](#what-you-can-do)
-- [Quick start](#quick-start)
-- [How your data stays private](#how-your-data-stays-private)
-- [How the verdict is made](#how-the-verdict-is-made)
-- [Project structure](#project-structure)
-- [Status and limits](#status-and-limits)
-- [License](#license)
 
 ## Why it exists
 
@@ -62,6 +59,9 @@ Other commands:
 
 ## How your data stays private
 
+<details>
+<summary>Show details</summary>
+
 ClaimNirnay has **no backend, no database and no accounts**. Your letter is read, checked and turned into a result inside your own browser tab, in memory. The server only hands out the app itself (code, the OCR engine and the public dataset of past rulings); nothing comes back to it.
 
 ```mermaid
@@ -96,7 +96,12 @@ The only copies that ever exist are the ones you make yourself: a letter you cop
 
 **Check it yourself:** open your browser's DevTools → Network tab, run a claim, and you will see only downloads from this site, never an upload.
 
+</details>
+
 ## How the verdict is made
+
+<details>
+<summary>Show details</summary>
 
 - Fixed rules decide, not a language model. The admissibility checks (wrote to the insurer first, waited long enough, time limit, money limit, not in court, personal policy) live in [`src/lib/rules.ts`](src/lib/rules.ts), and their numbers in [`data/rules_config.json`](data/rules_config.json).
 - Every check shows the rule it comes from, with a link.
@@ -111,7 +116,12 @@ The only copies that ever exist are the ones you make yourself: a letter you cop
 
 The rule engine is documented in [`docs/RULES.md`](docs/RULES.md).
 
+</details>
+
 ## Project structure
+
+<details>
+<summary>Show details</summary>
 
 ```
 data/             rule numbers, reason categories, past-rulings dataset
@@ -128,6 +138,8 @@ Built with Next.js 16, React 19, TypeScript, CSS Modules, pdf.js, Tesseract.js, 
 
 More detail: [product](docs/PRD.md), [architecture](docs/ARCHITECTURE.md), [data model](docs/DATA_MODEL.md), [design](docs/DESIGN.md).
 
+</details>
+
 ## Status and limits
 
 - The 20 past rulings in `data/awards.json` are **sample data** for development, and the app labels them that way. Real awards are still to be added.
@@ -140,3 +152,9 @@ More detail: [product](docs/PRD.md), [architecture](docs/ARCHITECTURE.md), [data
 The code is under the [MIT License](LICENSE).
 
 Made by [SVPG](https://github.com/svpg10).
+
+---
+
+<div align="center">
+<sub>Built by <a href="https://github.com/svpg10">SVPG</a> · <a href="https://svpg.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/svpg-vlsi">LinkedIn</a></sub>
+</div>
